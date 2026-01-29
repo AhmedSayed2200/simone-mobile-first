@@ -1,0 +1,45 @@
+@keyframes typing {
+0%{
+    content: "|"
+}
+10%{
+content: "De|"
+}
+20%{
+content:"Desi|"
+}
+30%{
+content: "Design|";
+}
+40%{
+content: "Designer|";
+}
+50%{
+content: "|"
+}
+51% {
+content: "De|";
+}
+60% {
+content: "Deve|";
+}
+70% {
+content: "Develo|";
+}
+90% {
+content: "Developer|";
+}
+100% {
+content: "Developer|";
+}
+}
+@keyframes move {
+  0% {
+    top: 0;
+    opacity: 1;
+  }
+  100% {
+    top: 30px;
+    opacity: 0;
+  }
+}

@@ -1,0 +1,112 @@
+/* ****** min-width: 650px ***** */
+@media screen and (min-width: 650px) {
+  h2 {
+    font-size: 80px;
+    font-weight: 700;
+    letter-spacing: 0.25rem;
+  }
+  .heading p {
+    font-size: 2.5rem;
+  }
+}
+/* ****** min-width: 785px ***** */
+@media screen and (min-width: 785px) {
+  /* ===========General======== */
+  h2 {
+    font-size: 6.25rem;
+    font-weight: 700;
+    letter-spacing: 0.25rem;
+  }
+  .heading p {
+    font-size: 3.125rem;
+  }
+  /* ******* about ******* */
+  #about .counter .item {
+    width: 25%;
+  }
+  #about .counter .item:not(:last-child) {
+    border-right: 0.0625rem solid rgba(76, 77, 77, 0.2);
+  }
+  #about .counter .item:first-child {
+    border-bottom: 0.0625rem solid transparent;
+  }
+  #about .counter .item:nth-child(2) {
+    border-bottom: 0.0625rem solid transparent;
+  }
+  /* ******* summer ******* */
+  #summery .summer-detailes {
+    display: flex;
+    flex-wrap: wrap;
+    column-gap: 1.25rem;
+  }
+  #summery .Education-content,
+  #summery .Experience-content {
+    width: calc((50% - 0.625rem));
+  }
+  #summery .items {
+    display: flex;
+    flex-wrap: wrap;
+    column-gap: 1.25rem;
+  }
+  #summery .items .skill-item {
+    width: calc((50% - 0.625rem));
+  }
+  /* ******* portfolio ******* */
+  #portfolio .container {
+    columns: 2;
+  }
+}
+/* ****** min-width: 991px ***** */
+@media screen and (min-width: 991px) {
+  /* ===========General======== */
+  h1 {
+    font-size: 3.125rem;
+    font-weight: 700;
+  }
+  /* ******* navbar ******* */
+  #navbar .nav-list {
+    position: static;
+    display: block;
+  }
+  #navbar ul {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0;
+  }
+  #navbar li {
+    padding-block: 0;
+    padding-right: 1.25rem;
+  }
+  input[type="checkbox"],
+  #navbar label {
+    display: none;
+  }
+  /* ******* home ******* */
+  #home .home-layer p,
+  #home .home-layer span,
+  #home .home-layer a {
+    font-size: 1.5625rem;
+  }
+  /* ******* about ******* */
+  #about .about-content {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    row-gap: 1.25rem;
+  }
+  #about .about-content .content-details {
+    width: calc(70% - 20px);
+    text-align: left;
+  }
+  #about .about-content .content-list {
+    width: 30%;
+  }
+  #about .about-content .counter {
+    width: 100%;
+  }
+    /* ******* portfolio ******* */
+  #portfolio .container {
+    columns: 3;
+  }
+}
